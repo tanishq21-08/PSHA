@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+
+# Claude Code local settings
+.claude/
+
+# Keep the sample data and example output figures committed so the repo is
+# self-demonstrating (README references examples/output/*.png). Remove the two
+# lines below if you'd rather keep the repo free of generated artifacts.
+# data/synthetic_catalogue.csv
+# examples/output/
